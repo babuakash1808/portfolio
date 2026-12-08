@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Akash Kumar | Aspiring Full-Stack Developer</title>
+<meta name="description" content="Portfolio of Akash Kumar, BCA student and aspiring full-stack developer.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Instrument+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#eef1f6;--ink:#101a33;--muted:#53607a;--accent:#2b50e8;--on:#fff;--line:#cbd3e3;--cell:#dde3f0}
+@media(prefers-color-scheme:dark){:root{--bg:#0e1424;--ink:#e8ecf7;--muted:#9aa6c4;--accent:#7b97ff;--on:#0e1424;--line:#26304b;--cell:#1a2340}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.0625rem/1.65 "Instrument Sans",system-ui,sans-serif}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.wrap{max-width:1000px;margin:0 auto;padding:0 1.5rem}
+nav{display:flex;gap:1.5rem;padding:1.5rem 0;font-weight:600}
+nav a{text-decoration:none}nav a:hover{color:var(--accent)}
+h1,h2,h3{font-family:"Bricolage Grotesque",system-ui,sans-serif;line-height:1.05;margin:0}
+h1{font-size:clamp(3.5rem,13vw,9.5rem);font-weight:800;letter-spacing:-.04em}
+h2{font-size:clamp(2rem,5vw,3rem);font-weight:800;letter-spacing:-.02em;margin-bottom:2rem}
+h3{font-size:1.5rem;font-weight:500}
+.role{font-size:1.5rem;font-weight:600;margin:1rem 0 .5rem;color:var(--accent)}
+.lead{max-width:62ch;color:var(--muted)}
+.links{display:flex;flex-wrap:wrap;gap:.75rem;margin:1.5rem 0}
+.btn{font:inherit;font-weight:600;display:inline-block;padding:.7rem 1.2rem;border:2px solid var(--ink);border-radius:.4rem;text-decoration:none;background:none;color:var(--ink);cursor:pointer}
+.btn:hover{border-color:var(--accent)}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:var(--on)}
+.grid{display:grid;grid-template-columns:repeat(16,1fr);gap:6px;margin:2.5rem 0 1rem}
+.grid i{aspect-ratio:1;background:var(--cell);border-radius:2px;animation:wave 1.2s ease-out both;animation-delay:var(--d)}
+.grid i:hover{background:var(--accent)}
+@keyframes wave{0%,100%{background:var(--cell)}40%{background:var(--accent)}}
+@media(prefers-reduced-motion:reduce){.grid i{animation:none}}
+section{padding:4rem 0;border-top:1px solid var(--line)}
+.proj{display:grid;grid-template-columns:1fr 1.4fr;gap:1rem 2rem;padding:1.5rem 0;border-bottom:1px solid var(--line)}
+.proj:first-child{padding-top:0}
+.tech{color:var(--muted);font-size:.95rem;margin:.5rem 0 0}
+.proj p{margin:0 0 .75rem}
+.proj a{margin-right:1rem;font-weight:600}
+dl{display:grid;grid-template-columns:12rem 1fr;gap:.9rem 2rem;margin:0}
+dt{font-weight:600}dd{margin:0;color:var(--muted)}
+ul{padding-left:1.2rem;margin:.5rem 0 0}
+form{display:grid;gap:1rem;max-width:560px}
+label{display:grid;gap:.35rem;font-weight:600}
+input,textarea{font:inherit;font-weight:400;padding:.7rem .8rem;border:2px solid var(--line);border-radius:.4rem;background:transparent;color:var(--ink)}
+input:focus,textarea:focus{border-color:var(--accent)}
+#status{min-height:1.6em;margin:0;color:var(--muted)}
+footer{padding:2rem 0 3rem;color:var(--muted);border-top:1px solid var(--line)}
+@media(max-width:700px){.proj,dl{grid-template-columns:1fr}dl{gap:.2rem}dd{margin-bottom:.8rem}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav aria-label="Main"><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#contact">Contact</a></nav>
+  <header>
+    <h1>Akash Kumar</h1>
+    <div class="grid" aria-hidden="true"></div>
+    <p class="role">Aspiring full-stack developer</p>
+    <p class="lead">Bachelor of Computer Applications student with a strong foundation in C, C++, Java, and Python. Experienced in building projects across machine learning, GPU parallel computing, and application development. Passionate about problem solving, clean code, and building reliable software.</p>
+    <div class="links">
+      <a class="btn primary" href="mailto:akashkumar829567@gmail.com">Email me</a>
+      <a class="btn" href="https://github.com/akashkumar829567-hash" target="_blank" rel="noopener">GitHub</a>
+      <a class="btn" href="https://linkedin.com/in/coder-akash18" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+  </header>
+
+  <section id="projects"><h2>Projects</h2><div id="list" aria-live="polite">Loading projects…</div></section>
+
+  <section id="skills"><h2>Technical skills</h2>
+    <dl>
+      <dt>Languages</dt><dd>C, C++, Java, Python, JavaScript, SQL, HTML/CSS</dd>
+      <dt>Web development</dt><dd>React, Node.js, Express.js, REST APIs, Responsive Design</dd>
+      <dt>Machine learning and data</dt><dd>scikit-learn, pandas, NumPy, Matplotlib, Seaborn</dd>
+      <dt>Databases</dt><dd>MySQL, MongoDB</dd>
+      <dt>Developer tools</dt><dd>Git, GitHub, VS Code, Jupyter Notebook, Linux</dd>
+      <dt>Core CS</dt><dd>Data Structures &amp; Algorithms, Object-Oriented Programming, DBMS, Operating Systems</dd>
+    </dl>
+  </section>
+
+  <section id="education"><h2>Education and achievements</h2>
+    <dl>
+      <dt>Education</dt><dd>Bachelor of Computer Applications (BCA), Galgotias University, Greater Noida, Uttar Pradesh</dd>
+      <dt>Coursework</dt><dd>Data Structures and Algorithms, Object-Oriented Programming, Database Management Systems, Operating Systems, Computer Networks, Machine Learning</dd>
+      <dt>Achievements</dt><dd><ul><li>NCC ‘B’ Certificate (National Cadet Corps)</li><li>NPTEL certification course in Entrepreneurship</li></ul></dd>
+    </dl>
+  </section>
+
+  <section id="contact"><h2>Contact</h2>
+    <form id="form" novalidate>
+      <label>Name<input name="name" autocomplete="name" required></label>
+      <label>Email<input name="email" type="email" autocomplete="email" required></label>
+      <label>Message<textarea name="message" rows="5" required></textarea></label>
+      <button class="btn primary" type="submit">Send message</button>
+      <p id="status" role="status"></p>
+    </form>
+  </section>
+  <footer>Akash Kumar · +91-8295670879 · akashkumar829567@gmail.com</footer>
+</div>
+<script>
+const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x)e.textContent=x;return e};
+const g=document.querySelector('.grid');
+for(let y=0;y<6;y++)for(let x=0;x<16;x++){const c=document.createElement('i');c.style.setProperty('--d',(x+y)*60+'ms');g.append(c)}
+
+const list=document.getElementById('list');
+fetch('/api/projects').then(r=>{if(!r.ok)throw 0;return r.json()}).then(ps=>{
+  list.replaceChildren(...ps.map(p=>{
+    const row=el('article','proj'),l=el('div'),r=el('div');
+    l.append(el('h3','',p.title),el('p','tech',p.tech.join(', ')));
+    r.append(el('p','',p.description));
+    [['Source code',p.github],['Live demo',p.live]].forEach(([t,u])=>{if(u){const a=el('a','',t);a.href=u;a.target='_blank';a.rel='noopener';r.append(a)}});
+    row.append(l,r);return row;
+  }));
+}).catch(()=>{list.textContent='Projects could not be loaded. Refresh the page to try again.'});
+
+const form=document.getElementById('form'),status=document.getElementById('status');
+form.addEventListener('submit',async e=>{
+  e.preventDefault();status.textContent='Sending…';
+  try{
+    const r=await fetch('/api/contact',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(Object.fromEntries(new FormData(form)))});
+    const d=await r.json();if(!r.ok)throw new Error(d.error);
+    form.reset();status.textContent='Message sent. I will reply to your email.';
+  }catch(err){status.textContent=err.message||'Message not sent. Check your connection and try again.'}
+});
+</script>
+</body>
+</html>
